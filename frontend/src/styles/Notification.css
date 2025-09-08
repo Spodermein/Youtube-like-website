@@ -1,0 +1,41 @@
+/* Notification.css */
+.notification-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100vw;
+    background-color: rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+.notification-box {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    text-align: center;
+    min-width: 280px;
+}
+
+    .notification-box p {
+        margin: 0;
+        font-size: 16px;
+        margin-bottom: 15px;
+    }
+
+    .notification-box button {
+        padding: 10px 20px;
+        background-color: #007bff;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+        .notification-box button:hover {
+            background-color: #0056b3;
+        }

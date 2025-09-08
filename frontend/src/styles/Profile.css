@@ -1,0 +1,82 @@
+/* Profile.css */
+
+/* Main container */
+.profile-container {
+    background-color: #f0f4f8;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Paper card styling */
+.profile-card {
+    padding: 30px;
+    margin-top: 30px;
+    background: white;
+    color: black;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+/* Profile header */
+.profile-header {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Avatar styling */
+.profile-avatar-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.profile-avatar {
+    width: 120px !important;
+    height: 120px !important;
+    cursor: pointer;
+    border: 3px solid #ff7e5f;
+    transition: transform 0.3s ease-in-out;
+}
+
+.profile-avatar:hover {
+    transform: scale(1.1);
+}
+
+/* Save button */
+.save-button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #00897b !important;
+    color: white;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.save-button:hover {
+    background-color: #00695c !important;
+}
+
+.remove-image-button {
+    width: auto; /* Adjusts size dynamically */
+    min-width: 120px; /* Ensures it's not too small */
+    height: 40px; /* Standard button height */
+    padding: 5px 15px; /* Better spacing */
+    font-size: 14px; /* Adjust text size */
+    text-transform: uppercase;
+}
+
+.interests-helper-text {
+    margin-bottom: 24px;
+    display: block;
+    font-style: italic;
+    color: #666;
+}
+

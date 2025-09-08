@@ -1,0 +1,210 @@
+/* Register.css */
+
+/* Center the form */
+.register-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #8ccbe5, #e0e4e6, #de7af0);
+    font-family: 'Poppins', sans-serif;
+    padding: 40px 20px;
+}
+
+/* Form styling */
+.register-form {
+    width: 500px;
+    padding: 40px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    border: 2px solid #000000; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Input fields */
+.register-input {
+    width: 100%;
+    padding: 12px;
+    margin: 0;
+    border-radius: 5px;
+    border: 2px solid #000000;
+    background-color: #fff8f8;
+    outline: none;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.register-input::placeholder {
+    border-color: #1e90ff;
+    box-shadow: 0 0 5px rgba(30, 144, 255, 0.5);
+    outline: none;
+}
+
+/* Buttons */
+.register-button {
+    width: 100%;
+    padding: 12px;
+    background: #1e90ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.register-input:focus {
+    border-color: #1e90ff;
+    box-shadow: 0 0 5px rgba(30, 144, 255, 0.5);
+    outline: none;
+}
+
+.login-input::placeholder {
+    color: #999;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/* Password Strength Meter */
+.password-strength-bar div {
+    width: 100%;
+    height: 5px;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 3px;
+    margin-top: 5px;
+    transition: width 0.3s ease, background-color 0.3s ease;
+}
+
+.password-strength-meter {
+    height: 100%;
+    transition: width 0.3s ease, background-color 0.3s ease;
+    border-radius: 3px;
+}
+
+.password-strength-bar .weak {
+    background-color: red;
+}
+
+.password-strength-bar .medium {
+    background-color: orange;
+}
+
+.password-strength-bar .strong {
+    background-color: green;
+}
+
+/* Password Strength Text */
+.password-strength-text {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* Links and Text */
+.regsister-form p, .register-form label {
+    color: rgb(0, 0, 0);
+    font-size: 14px;
+}
+
+.register-form a {
+    color: #067eff;
+    text-decoration: underline;
+}
+
+/* Arrange fields in rows */
+.input-row {
+    display: flex;
+    gap: 15px;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+}
+
+/* Ensure input fields take equal width */
+.input-row div {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Password match container */
+.confirm-password-container {
+    position: relative;
+    width: 100%; /* Ensures it takes full width */
+}
+
+.password-input-wrapper {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Password match icon */
+.password-match-icon {
+    position: absolute;
+    right: 10px;
+    top: 60%;
+    transform: translateY(-50%);
+}
+
+.password-rules {
+    text-align: left;  
+    margin-bottom: 1rem;
+  }
+
+.password-rule-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px 0;
+    text-align: left;
+    color: #000000;
+    font-size: 15px;
+    line-height: 1.8;
+  }
+  
+  .password-rule-list li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .rule-icon {
+    font-size: 14px;
+  }
+  
+  .rule-icon.pass {
+    color: #4CAF50; /* green */
+  }
+  
+  .rule-icon.fail {
+    color: #e74c3c; /* red */
+  }
+  
+  .select-role {
+    margin-bottom: 40px;
+  }
+  
+  .password-strength-wrapper {
+    margin-bottom: 50px; /* Adjust this value as needed */
+  }
+
+.password-input-with-counter {
+  position: relative; /* Needed for absolute positioning the count */
+}
+
+.char-count {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.8rem;
+  font-weight: bold;
+  background-color: rgba(255, 251, 251, 0.8); /* subtle contrast bubble */
+  padding: 2px 6px;
+  border-radius: 12px;
+  pointer-events: none;
+  border: 1px solid #ccc;
+  box-shadow: 0 0 3px rgba(0,0,0,0.2);
+}
+
+  

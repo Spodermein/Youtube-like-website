@@ -1,0 +1,297 @@
+/* Dashboard.css */
+
+/* Use Google Fonts for a nicer modern look */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+/* Reset font-family and base styles ONLY inside dashboard-container */
+.dashboard-container {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+        Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    padding: 3rem 2rem;
+    background: linear-gradient(135deg, #e0eafc, #cfdef3);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    animation: fadeIn 1s ease-in-out;
+    color: #222;
+    user-select: none;
+}
+
+/* Dashboard Card Styling */
+.dashboard-container .dashboard-card {
+    width: 100%;
+    max-width: 1100px;
+    padding: 3rem 3rem 4rem;
+    background: #ffffffcc; /* slight translucency */
+    border-radius: 20px;
+    box-shadow: 0px 12px 32px rgba(0, 0, 0, 0.12);
+    transition: box-shadow 0.4s ease-in-out, transform 0.3s ease;
+    backdrop-filter: saturate(180%) blur(12px);
+    border: 1px solid #d3dce6;
+    position: relative;
+}
+
+.dashboard-container .dashboard-card:hover {
+    box-shadow: 0px 18px 48px rgba(0, 0, 0, 0.2);
+    transform: translateY(-6px);
+}
+
+/* User Info Section */
+.dashboard-container .user-info {
+    text-align: center;
+    margin-bottom: 3rem;
+    animation: slideUp 1s ease forwards;
+    opacity: 0;
+    animation-delay: 0.2s;
+    animation-fill-mode: forwards;
+}
+
+.dashboard-container .profile-avatar {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 1.5rem;
+    border: 4px solid #3f51b5;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 4px 14px rgba(63, 81, 181, 0.4);
+    transition: box-shadow 0.3s ease;
+}
+
+.dashboard-container .profile-avatar:hover {
+    box-shadow: 0 8px 24px rgba(63, 81, 181, 0.7);
+}
+
+.dashboard-container .user-info h5 {
+    font-weight: 700;
+    font-size: 2rem;
+    margin-bottom: 0.4rem;
+    color: #2c387e;
+    letter-spacing: 0.02em;
+}
+
+.dashboard-container .bio-text {
+    font-style: italic;
+    margin: 0.8rem auto 1.2rem;
+    color: #666;
+    max-width: 600px;
+    font-size: 1.1rem;
+    line-height: 1.5;
+}
+
+/* Joined Date */
+.dashboard-container .user-info .MuiTypography-subtitle2 {
+    color: #888;
+    font-size: 0.9rem;
+    letter-spacing: 0.04em;
+}
+
+/* Section Titles */
+.dashboard-container h6 {
+    margin-bottom: 1.5rem;
+    color: #3f51b5;
+    font-weight: 700;
+    font-size: 1.4rem;
+    border-bottom: 3px solid #3f51b5;
+    padding-bottom: 6px;
+    letter-spacing: 0.03em;
+}
+
+/* Sections */
+.dashboard-container .certificates-section,
+.dashboard-container .interests-section,
+.dashboard-container .videos-section {
+    margin-top: 3rem;
+    animation: slideUp 1s ease forwards;
+    opacity: 0;
+    animation-delay: 0.4s;
+    animation-fill-mode: forwards;
+}
+
+/* Lists */
+.dashboard-container ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin-top: 0.8rem;
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.dashboard-container ul li {
+    margin-bottom: 0.7rem;
+    font-size: 1.1rem;
+    color: #444;
+    background: #f0f4ff;
+    padding: 0.65rem 1rem;
+    border-radius: 10px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    box-shadow: 0 2px 6px rgba(63, 81, 181, 0.1);
+    cursor: default;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.dashboard-container ul li:hover {
+    background-color: #3f51b5;
+    color: white;
+    box-shadow: 0 4px 12px rgba(63, 81, 181, 0.3);
+    cursor: pointer;
+}
+
+/* Add icons in list items - placeholder span.icon for you to replace */
+.dashboard-container ul li .icon {
+    font-size: 1.2rem;
+    color: #3f51b5;
+}
+
+/* Video Gallery */
+.dashboard-container .video-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1rem;
+    animation: fadeInUp 1s ease-out;
+}
+
+/* Individual Video Card */
+.dashboard-container .video-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: #fafbff;
+    padding: 1.2rem 1rem;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(63, 81, 181, 0.15);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    text-decoration: none;
+    color: #2c387e;
+    cursor: pointer;
+    filter: drop-shadow(0 0 2px rgba(63,81,181,0.12));
+    position: relative;
+    overflow: hidden;
+}
+
+.dashboard-container .video-card:hover {
+    transform: translateY(-8px) scale(1.05);
+    box-shadow: 0 10px 28px rgba(63, 81, 181, 0.3);
+    filter: drop-shadow(0 0 6px rgba(63,81,181,0.25));
+}
+
+.dashboard-container .video-card img {
+    width: 100%;
+    height: 120px;
+    border-radius: 12px;
+    margin-bottom: 0.7rem;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.dashboard-container .video-card:hover img {
+    transform: scale(1.1);
+}
+
+.dashboard-container .video-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #1a237e;
+    user-select: none;
+}
+
+/* Loading Spinner Container */
+.dashboard-container .loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .dashboard-container .dashboard-card {
+        padding: 2rem 2rem 3rem;
+    }
+
+    .dashboard-container .profile-avatar {
+        width: 100px;
+        height: 100px;
+    }
+
+    .dashboard-container h6 {
+        font-size: 1.25rem;
+    }
+
+    .dashboard-container .video-gallery {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .dashboard-container {
+        padding: 2rem 1rem;
+    }
+
+    .dashboard-container .dashboard-card {
+        padding: 1.5rem 1.5rem 2.5rem;
+    }
+
+    .dashboard-container .profile-avatar {
+        width: 90px;
+        height: 90px;
+    }
+
+    .dashboard-container h6 {
+        font-size: 1.1rem;
+    }
+}
+
+/* New Chart Section Styling */
+.dashboard-container .progress-chart-section {
+    margin-top: 3rem;
+    animation: slideUp 1s ease forwards;
+    opacity: 0;
+    animation-delay: 0.6s;
+    animation-fill-mode: forwards;
+}
+
+.dashboard-container .progress-chart-section h6 {
+    font-weight: 700;
+    color: #1976d2;
+    margin-bottom: 1rem;
+}

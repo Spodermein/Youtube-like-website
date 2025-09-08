@@ -1,0 +1,153 @@
+.key-learning-container {
+    width: 95%;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 36px;
+    background: linear-gradient(135deg, #fdfdfd, #f0f0f0);
+    border: 2px solid #000;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+    transition: all 0.3s ease-in-out;
+}
+
+.key-learning-heading {
+    text-align: center;
+    font-size: 28px;
+    color: #111;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 3px dashed #000;
+    font-weight: 700;
+}
+
+.key-learning-description {
+    text-align: center;
+    font-style: italic;
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 32px;
+    line-height: 1.6;
+}
+
+.key-learning-input-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 36px;
+}
+
+.key-learning-textarea {
+    min-height: 150px;
+    padding: 18px;
+    font-size: 16px;
+    line-height: 1.6;
+    border-radius: 12px;
+    border: 2px solid #000;
+    background-color: #fffaf0;
+    font-family: 'Segoe UI', sans-serif;
+    transition: all 0.3s ease;
+}
+
+.key-learning-textarea:focus {
+    outline: none;
+    border-color: #28a745;
+    background-color: #fff;
+    box-shadow: 0 0 8px rgba(40, 167, 69, 0.3);
+}
+
+.key-learning-button {
+    align-self: flex-end;
+    padding: 12px 24px;
+    background: linear-gradient(135deg, #28a745, #218838);
+    color: white;
+    font-weight: 600;
+    font-size: 15px;
+    border: 2px solid #000;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.key-learning-button:hover {
+    background: linear-gradient(135deg, #218838, #1e7e34);
+    transform: scale(1.05);
+}
+
+.key-learning-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 24px;
+}
+
+.key-learning-item {
+    margin-bottom: 22px;
+    padding: 20px;
+    background: linear-gradient(135deg, #ffffff, #f2f2f2);
+    border: 2px solid #000;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: box-shadow 0.3s ease;
+}
+
+.key-learning-item:hover {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.key-learning-meta {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.key-learning-text {
+    margin: 0;
+    font-size: 15px;
+    color: #111;
+    line-height: 1.6;
+}
+
+.key-learning-actions {
+    margin-top: 14px;
+    display: flex;
+    gap: 14px;
+}
+
+.key-learning-edit,
+.key-learning-delete {
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    border: 2px solid #000;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.key-learning-edit {
+    background-color: #ffc107;
+    color: #111;
+}
+
+.key-learning-edit:hover {
+    background-color: #e0a800;
+    transform: scale(1.05);
+}
+
+.key-learning-delete {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.key-learning-delete:hover {
+    background-color: #c82333;
+    transform: scale(1.05);
+}
+
+.key-learning-placeholder {
+    font-family: 'Segoe UI', sans-serif;
+    color: #999;
+    font-size: 15px;
+    text-align: center;
+    margin-top: 12px;
+}
